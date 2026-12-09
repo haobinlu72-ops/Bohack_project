@@ -1,5 +1,6 @@
 # 视频语音识别工具
 
+未完全完成
 基于 Vue 3 + TypeScript + AssemblyAI 的视频语音识别应用。
 
 ## 功能特性
